@@ -1,0 +1,4 @@
+Setting,Best Validation Reward,Final Training Average,Test Reward,Convergence Episode
+buffer=1000,500.0,296.0,500.0,Not converged
+buffer=10000,247.2,199.1,394.5,Not converged
+buffer=50000,290.4,127.8,281.0,Not converged

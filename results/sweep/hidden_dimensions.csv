@@ -1,0 +1,4 @@
+Setting,Best Validation Reward,Final Training Average,Test Reward,Convergence Episode
+hidden=64,500.0,75.9,500.0,Not converged
+hidden=128,247.2,199.1,394.5,Not converged
+hidden=256,355.2,131.7,421.7,Not converged

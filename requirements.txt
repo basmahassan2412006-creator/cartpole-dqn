@@ -1,0 +1,8 @@
+torch
+gymnasium
+numpy
+matplotlib
+pandas
+pillow
+pytest
+jupyter

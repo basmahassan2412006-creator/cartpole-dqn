@@ -1,0 +1,4 @@
+Setting,Best Validation Reward,Final Training Average,Test Reward,Convergence Episode
+"Baseline (128,128)",247.2,199.1,394.5,Not converged
+"Deep (256,128,64)",390.0,126.2,237.0,Not converged
+Wide (512),222.0,87.2,187.6,Not converged
