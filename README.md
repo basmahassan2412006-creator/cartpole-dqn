@@ -9,15 +9,13 @@ and an architecture comparison.
 ## Team
 | # | Member | Part | File |
 |---|--------|------|------|
-| 1 | (اكتبوا الاسم) | Environment + random agent | `src/environment.py` |
-| 2 | (اكتبوا الاسم) | Replay buffer | `src/replay_buffer.py` |
-| 3 | (اكتبوا الاسم) | DQN network | `src/dqn.py` |
-| 4 | (اكتبوا الاسم) | Training logic | `src/training.py` |
-| 5 | (اكتبوا الاسم) | Full training + validation | `src/train_dqn.py` |
-| 6 | (اكتبوا الاسم) | Visualization, save/load, GIF | `src/visualization.py` |
-| 7 | (اكتبوا الاسم) | Experiments | `src/experiments.py` |
-
-(Fill in each member's name next to their part.)
+| 1 | Safaa El-Husseiny | Environment + random agent | `src/environment.py` |
+| 2 | Nourhan Yasser | Replay buffer | `src/replay_buffer.py` |
+| 3 | Basma Hassan | DQN network | `src/dqn.py` |
+| 4 | Alaa Ahmed | Training logic | `src/training.py` |
+| 5 | Ahmed Abdelmoneim | Full training + validation | `src/train_dqn.py` |
+| 6 | Mahmoud Youssef | Visualization, save/load, GIF | `src/visualization.py` |
+| 7 | Tasbeeh | Experiments | `src/experiments.py` |
 
 ## Structure
 ```
